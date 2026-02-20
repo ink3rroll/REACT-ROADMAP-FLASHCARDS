@@ -1,0 +1,79 @@
+/* * {
+  outline: solid;
+} */
+
+#root {
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+
+.container {
+  width: 100vw;
+  max-width: 700px;
+}
+
+.progress-bar-container {
+  border-style: solid;
+  border-color: #a6a099;
+  border-radius: 15px;
+  padding: 4px;
+  text-align: end;
+}
+
+.progress {
+  background-color: rgb(166, 160, 153);
+  border-radius: 10px;
+  transition: width 0.5s ease-in-out;
+  height: 30px;
+  text-align: center;
+}
+.progress-percentage {
+  text-align: center;
+}
+
+
+.progress-current-of-total {
+  text-align: right;
+  position: absolute;
+  margin-left: -65px;
+}
+
+.description-container {
+  text-align: center;
+}
+
+.flash-card-container {
+  border-style: solid;
+  border-color: rgb(166, 160, 153);
+  border-radius: 21px;
+  margin-top: 10px;
+  padding: 4px;
+}
+
+.flash-card-inner-container {
+  display: flex;
+  align-items: center;
+  border-radius: 15px;
+  justify-content: center;
+  height: 40vh;
+}
+
+.flash-card-description {
+  border-radius: 15px;
+  max-width: 400px;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-around;
+  border-radius: 15px;
+  margin-top: 4px;
+  padding: 4px;
+}
+
+button {
+  background-color: transparent;
+}
